@@ -1,0 +1,20 @@
+{
+  "name": "reelroom",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Browser-based highlight selection and vertical video editing with local inference",
+  "scripts": {
+    "build": "node scripts/assets.mjs && esbuild analysis.tsx --bundle --minify --outfile=dist/analysis.js",
+    "test": "node tests/framing.cjs"
+  },
+  "dependencies": {
+    "@techstark/opencv-js": "5.0.0-release.1",
+    "onnxruntime-web": "1.20.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@napi-rs/canvas": "1.2.1",
+    "esbuild": "0.28.2"
+  }
+}

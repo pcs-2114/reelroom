@@ -1,0 +1,12 @@
+node_modules/
+.env*
+.DS_Store
+.openai/
+*.mp4
+*.mov
+*.webm
+*.log
+
+/dist/model.onnx
+/dist/opencv.js
+/dist/ort-wasm-simd-threaded.wasm
